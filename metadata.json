@@ -1,0 +1,4 @@
+{
+  "name": "Telegram Phantom",
+  "description": "A Chrome Extension utility to enable disappearing media on Telegram Web A via React Fiber injection."
+}
